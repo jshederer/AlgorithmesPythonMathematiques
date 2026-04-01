@@ -18,7 +18,7 @@
  
  Pour un seuil de 500, l'algorithme utilise 185135 boucles (moins d'une seconde) contre 20833250 (plus de 20 secondes) pour l'algorithme basique.
   
-##RacinesFonctionsIntervallePrecision.py
+## RacinesFonctionsIntervallePrecision.py
  Algorithme très simple de recherche des racines par parcours des images d'une fonction entre un minimum et un maximum par un pas défini (précision en puissance de 10)
  
  
